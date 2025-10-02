@@ -1,0 +1,9 @@
+Run
+ExecutionLoop
+PROXY_EXECUTE
+GetProcAddressWithHash
+FreeAgentProfile
+ResolveImplantAPIs
+ObtainAgentProfile
+InitChannel
+CodeDispatcher

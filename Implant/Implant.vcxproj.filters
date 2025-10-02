@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Source Files\CodeDispatcher">
+      <UniqueIdentifier>{d9af5d72-be17-4de7-beee-eb19157d0a82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\CodeDispatcher">
+      <UniqueIdentifier>{a1d01c20-c997-4be4-98b1-f9091a105513}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\FunctionResolver">
+      <UniqueIdentifier>{28c21040-22d9-4b94-b6f2-85648fedf4c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\FunctionResolver">
+      <UniqueIdentifier>{21c3e502-9d41-440c-aec6-17b51af79a94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\CallingConventions">
+      <UniqueIdentifier>{5e9f36b5-fa95-4df8-acee-b52610d74a2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CallingConventions">
+      <UniqueIdentifier>{eee099b7-602e-4e30-858c-47e74f8298c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Profile">
+      <UniqueIdentifier>{421ecea3-0e3f-4947-892b-50aee44b585c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Profile">
+      <UniqueIdentifier>{d23a00c5-bd4f-4964-af28-3f16334cdfe7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="entry.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CodeDispatcher\code_dispatcher.c">
+      <Filter>Source Files\CodeDispatcher</Filter>
+    </ClCompile>
+    <ClCompile Include="Profile\profile.c">
+      <Filter>Source Files\Profile</Filter>
+    </ClCompile>
+    <ClCompile Include="FunctionResolver\function_resolver.c">
+      <Filter>Source Files\FunctionResolver</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="FunctionResolver\function_resolver.h">
+      <Filter>Header Files\FunctionResolver</Filter>
+    </ClInclude>
+    <ClInclude Include="CodeDispatcher\code_dispatcher.h">
+      <Filter>Header Files\CodeDispatcher</Filter>
+    </ClInclude>
+    <ClInclude Include="CallingConventions\x64_windows_stdcall.h">
+      <Filter>Header Files\CallingConventions</Filter>
+    </ClInclude>
+    <ClInclude Include="Profile\profile.h">
+      <Filter>Header Files\Profile</Filter>
+    </ClInclude>
+    <ClInclude Include="constants.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="windows_definitions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="CallingConventions\x64_windows_stdcall.asm">
+      <Filter>Source Files\CallingConventions</Filter>
+    </MASM>
+  </ItemGroup>
+</Project>
